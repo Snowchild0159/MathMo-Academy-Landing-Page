@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 600" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- A triangle in chalk -->
+  <g transform="translate(53 143) rotate(-12)" stroke="#90c7fb" stroke-width="2.6">
+    <path d="M5 70Q5 43 3 -3C46 27 73 46 109 71Q55 70 3 72"/>
+    <path d="M6 56Q14 55 20 56L20 70" stroke="#3ff6f0"/>
+    <path d="M86 55 Q78 59 79 70" stroke-width="2"/>
+    <path d="M8 74Q72 71 105 73" stroke-width="1.1" opacity=".5"/>
+  </g>
+  <!-- Parabola -->
+  <g transform="translate(492 121) rotate(9)" stroke-width="2.4">
+    <g stroke="#9cc4f9">
+      <path d="M6 87Q76 85 150 87M142 80L151 87L141 93"/>
+      <path d="M73 115Q70 39 73 0M67 8L73 -1L79 9"/>
+      <path d="M32 83V91M54 84L53 90M93 83L92 90M113 84V90M69 45L77 44M69 65L76 64" stroke-width="1.6"/>
+    </g>
+    <path d="M17 11Q44 88 72 86Q102 87 127 9" stroke="#3de2f1" stroke-width="3.6"/>
+    <path d="M20 13Q41 83 68 85" stroke="#3de2f1" opacity=".5" stroke-width="2"/>
+  </g>
+  <!-- Hand-drawn accents -->
+  <g stroke="#12e4ea" stroke-width="5">
+    <path d="M443 66L455 41M460 79L487 58M471 97L494 91"/>
+  </g>
+  <g stroke="#88bbf1" stroke-width="3">
+    <path d="M94 362L113 378M111 359L97 379" opacity=".7"/>
+    <path d="M177 75L196 77M187 66L185 85" opacity=".65"/>
+  </g>
+  <g stroke="#32e4ed" stroke-width="3">
+    <path d="M588 365L609 358M595 352L601 372" opacity=".85"/>
+  </g>
+</svg>
